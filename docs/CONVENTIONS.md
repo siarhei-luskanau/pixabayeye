@@ -69,10 +69,10 @@ set. See `docs/ARCHITECTURE.md` for why these variants exist.
 
 ## ktlint
 
-Rules come from `ktlint.gradle` at repo root (registers `ktlintCheck`/`ktlintFormat` as
-plain `JavaExec` tasks running the Pinterest ktlint CLI — not the Gradle ktlint plugin).
+Rules come from `ktlint.gradle.kts` at repo root (registers `ktlintCheck`/`ktlintFormat` as
+plain `JavaExec` tasks running the ktlint CLI (`io.github.ktlint.core:ktlint-cli`) — not the Gradle ktlint plugin).
 Scope is `src/**/*.kt`, `buildSrc/**/*.kt`, `convention-plugin-multiplatform/**/*.kt`,
-and `**.kts`, excluding `**/build/**`. `ktlint.gradle` also references a
+and `**.kts`, excluding `**/build/**`. `ktlint.gradle.kts` also references a
 `convention-plugin-test-option` path (inconsistently between its two tasks —
 `ktlintCheck` uses the bare directory name, `ktlintFormat` uses
 `convention-plugin-test-option/**/*.kt`) but no such directory exists anywhere in this

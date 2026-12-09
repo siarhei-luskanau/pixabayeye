@@ -102,6 +102,7 @@ private fun HitResponse.toImageHitModel(): HitModel = HitModel(
     duration = null,
     videosModel = null
 )
+
 private fun HitResponse.toVideoHitModel(): HitModel = HitModel(
     id = this.id,
     pageURL = this.pageURL,
